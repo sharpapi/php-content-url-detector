@@ -87,19 +87,208 @@ try {
 
 ## Example Response
 ```json
+
 {
-  "data": {
-    "type": "api_job_result",
-    "id": "job-id-here",
-    "attributes": {
-      "status": "success",
-      "type": "content_processing",
-      "result": {
-        "content": "Processed result content here..."
-      }
+    "data": {
+        "type": "api_job_result",
+        "id": "4b9035d5-27ad-401a-ab15-46d398ca7025",
+        "attributes": {
+            "status": "success",
+            "type": "content_detect_urls",
+            "result": [
+                {
+                    "url": "http://example.com",
+                    "protocol": "http"
+                },
+                {
+                    "url": "https://example.com",
+                    "protocol": "https"
+                },
+                {
+                    "url": "ftp://example.com",
+                    "protocol": "ftp"
+                },
+                {
+                    "url": "sftp://example.com",
+                    "protocol": "sftp"
+                },
+                {
+                    "url": "ftps://example.com",
+                    "protocol": "ftps"
+                },
+                {
+                    "url": "mailto:someone@example.com",
+                    "protocol": "mailto"
+                },
+                {
+                    "url": "tel:+1234567890",
+                    "protocol": "tel"
+                },
+                {
+                    "url": "file:///C:/path/to/file",
+                    "protocol": "file"
+                },
+                {
+                    "url": "ws://example.com",
+                    "protocol": "ws"
+                },
+                {
+                    "url": "wss://example.com",
+                    "protocol": "wss"
+                },
+                {
+                    "url": "gopher://example.com",
+                    "protocol": "gopher"
+                },
+                {
+                    "url": "irc://irc.example.com",
+                    "protocol": "irc"
+                },
+                {
+                    "url": "ircs://irc.example.com",
+                    "protocol": "ircs"
+                },
+                {
+                    "url": "magnet:?xt=urn:btih:...",
+                    "protocol": "magnet"
+                },
+                {
+                    "url": "smb://example.com/share",
+                    "protocol": "smb"
+                },
+                {
+                    "url": "nfs://example.com/path",
+                    "protocol": "nfs"
+                },
+                {
+                    "url": "ssh://user@example.com",
+                    "protocol": "ssh"
+                },
+                {
+                    "url": "rtsp://example.com",
+                    "protocol": "rtsp"
+                },
+                {
+                    "url": "vpn://example.com",
+                    "protocol": "vpn"
+                },
+                {
+                    "url": "about:blank",
+                    "protocol": "about"
+                },
+                {
+                    "url": "chrome://settings",
+                    "protocol": "chrome"
+                },
+                {
+                    "url": "edge://settings",
+                    "protocol": "edge"
+                },
+                {
+                    "url": "javascript:alert('Hello');",
+                    "protocol": "javascript"
+                },
+                {
+                    "url": "ldap://example.com",
+                    "protocol": "ldap"
+                },
+                {
+                    "url": "ldaps://example.com",
+                    "protocol": "ldaps"
+                },
+                {
+                    "url": "urn:isbn:0451450523",
+                    "protocol": "urn"
+                },
+                {
+                    "url": "gemini://example.com",
+                    "protocol": "gemini"
+                },
+                {
+                    "url": "sip:user@example.com",
+                    "protocol": "sip"
+                },
+                {
+                    "url": "sips:user@example.com",
+                    "protocol": "sips"
+                },
+                {
+                    "url": "callto://+1234567890",
+                    "protocol": "callto"
+                },
+                {
+                    "url": "web+myapp://example",
+                    "protocol": "web+"
+                },
+                {
+                    "url": "ms-word:ofe|u|https://example.com/doc.docx",
+                    "protocol": "ms-word"
+                },
+                {
+                    "url": "zoommtg://zoom.us/join?confno=123456789",
+                    "protocol": "zoom"
+                },
+                {
+                    "url": "msteams://example.com",
+                    "protocol": "msteams"
+                },
+                {
+                    "url": "slack://open?team=example",
+                    "protocol": "slack"
+                },
+                {
+                    "url": "itms://itunes.apple.com/...",
+                    "protocol": "itms"
+                },
+                {
+                    "url": "maps://?q=1600+Amphitheatre+Parkway",
+                    "protocol": "maps"
+                },
+                {
+                    "url": "ms-web://example.com",
+                    "protocol": "ms-web"
+                },
+                {
+                    "url": "news:comp.lang.python",
+                    "protocol": "news"
+                },
+                {
+                    "url": "nntp://news.example.com",
+                    "protocol": "nntp"
+                },
+                {
+                    "url": "intent://scan/#Intent;...",
+                    "protocol": "android"
+                },
+                {
+                    "url": "paypal://",
+                    "protocol": "paypal"
+                },
+                {
+                    "url": "vnc://example.com",
+                    "protocol": "vnc"
+                },
+                {
+                    "url": "tor://example.onion",
+                    "protocol": "tor"
+                },
+                {
+                    "url": "ed2k://|file|...",
+                    "protocol": "ed2k"
+                },
+                {
+                    "url": "secondlife://Region/128/128/0",
+                    "protocol": "second-life"
+                },
+                {
+                    "url": "aaa://",
+                    "protocol": "aaas"
+                }
+            ]
+        }
     }
-  }
 }
+
 ```
 ---
 
